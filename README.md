@@ -29,6 +29,11 @@
 <img width="736" height="552" alt="Sales Analytics Dashboard Design" src="https://github.com/user-attachments/assets/ff4c2ce8-7b69-4e0c-97ed-62dc2f9696b6" />
 <hr></hr>
 
+#9<br>
+<img width="736" height="552" alt="Dashboard Design" src="https://github.com/user-attachments/assets/fbc39ba8-e6d7-43af-a42a-30f5d90b524f" />
+<hr></hr>
+
+
 
 
 
