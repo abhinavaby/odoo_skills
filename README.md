@@ -33,6 +33,12 @@
 <img width="736" height="552" alt="Dashboard Design" src="https://github.com/user-attachments/assets/fbc39ba8-e6d7-43af-a42a-30f5d90b524f" />
 <hr></hr>
 
+#10<br>
+<img width="736" height="552" alt="Give Your Data a Beautiful Home — Discover Free Dashboard UI Kits (1)" src="https://github.com/user-attachments/assets/dd99a82c-1bf7-4100-9752-616c5cdee7b0" />
+<hr></hr>
+
+
+
 
 
 
