@@ -21,6 +21,11 @@
 <img width="736" height="552" alt="Top 10 Dashboard Design Examples" src="https://github.com/user-attachments/assets/7b059dd8-149d-44e1-9b4e-928c479c24a2" />
 <hr></hr>
 
+#7<br>
+<img width="736" height="1165" alt="Dashboard ui_ux _ Finance Management _ Дашборд - Kristi Kamlykova" src="https://github.com/user-attachments/assets/5aa41877-5010-4970-9315-f6921cf99613" />
+<hr></hr>
+
+
 
 
 
