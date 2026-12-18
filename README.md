@@ -25,6 +25,10 @@
 <img width="736" height="1165" alt="Dashboard ui_ux _ Finance Management _ Дашборд - Kristi Kamlykova" src="https://github.com/user-attachments/assets/5aa41877-5010-4970-9315-f6921cf99613" />
 <hr></hr>
 
+#8<br>
+<img width="736" height="552" alt="Sales Analytics Dashboard Design" src="https://github.com/user-attachments/assets/ff4c2ce8-7b69-4e0c-97ed-62dc2f9696b6" />
+<hr></hr>
+
 
 
 
